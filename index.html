@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mũgambo · HCI Design Case Study · Group 5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">Mũgambo</a>
+    <div class="nav-div"></div>
+    <a href="#empathize" class="nav-pill" data-s="empathize"><span class="nav-num">01</span> Empathize</a>
+    <a href="#define" class="nav-pill" data-s="define"><span class="nav-num">02</span> Define</a>
+    <a href="#ideate" class="nav-pill" data-s="ideate"><span class="nav-num">03</span> Ideate</a>
+    <a href="#prototype" class="nav-pill" data-s="prototype"><span class="nav-num">04</span> Prototype</a>
+    <a href="#test" class="nav-pill" data-s="test"><span class="nav-num">05</span> Test</a>
+    <a href="#research" class="nav-pill" data-s="research">Research</a>
+    <a href="#persona" class="nav-pill" data-s="persona">Persona</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">HCI Design Case Study · Group 5 · Strathmore University SCES · 2025/2026</p>
+    <h1 class="hero-title">Mũg<em>ambo</em></h1>
+    <p class="hero-sub">A discreet GBV reporting and support ecosystem for Kibera and Kikuyu communities designed through radical empathy with the people who need it most.</p>
+    <div class="hero-meta">
+      <div class="meta-block">
+        <strong>Group 5</strong>
+        <p>190004 · Chingwena Mukundi Witness<br>189588 · Mutungi Travis Njenga<br>183523 · Karanei Kimutai Michael<br>189984 · Muriuki Alvin Murithi<br>189595 · Natalie Chelagat</p>
+      </div>
+      <div class="meta-block">
+        <strong>Course</strong>
+        <p>Human-Computer Interaction<br>Strathmore University SCES<br></p>
+      </div>
+      <div class="meta-block">
+        <strong>Scope</strong>
+        <p>5 Activities · Full Semester<br>Lo-Fi → Mid-Fi → Hi-Fi Prototypes<br>Kibera / Kikuyu Field Research</p>
+      </div>
+    </div>
+    <div class="scroll-hint"><div class="scroll-line"></div><span>Scroll through the process</span></div>
+  </div>
+</section>
+
+<!-- ══════════════════════ 01 EMPATHIZE ══════════════════════ -->
+<section class="section" id="empathize">
+  <div class="wm">Empathize</div>
+  <div class="c">
+    <p class="slabel fade">01 / Empathize · Activity 1, Phase 1</p>
+    <h2 class="sh fade">The Wall of Voices</h2>
+    <p class="si fade">Phase 1 surfaced raw testimonies from community voices ; Grace, Patrick, and Noline Sepetu, during fieldwork in Kibera and Kikuyu. These are the words that defined everything that followed.</p>
+
+    <div class="pu-badge fade">Primary user focus: Victims of Gender Based Violence (GBV)</div>
+
+    <div class="q-grid fade">
+      <div class="q-card">
+        <p class="q-text">"In Kibera, young women suffer,they go through a lot of GBV, they suffer, they go through mental torture, physical torture, everything."</p>
+        <p class="q-src">Noline Sepetu · <span>Community Voice</span></p>
+      </div>
+      <div class="q-card">
+        <p class="q-text">"That one boy got an A, a plain A. But unfortunately, he's not going to pursue his dreams of being a surgeon because the parents cannot pay for higher education."</p>
+        <p class="q-src">Patrick · <span>Community Champion</span></p>
+      </div>
+      <div class="q-card">
+        <p class="q-text">"The parents are not available for the kids, the parent has to go to work. So the kids become parents to the other ones. The older sibling has to take care of the young one."</p>
+        <p class="q-src">Patrick · <span>Community Champion</span></p>
+      </div>
+      <div class="q-card q-card--sw">
+        <p class="q-text">"Na utapata hiyo mimba ni ya watu hapo karibu tu." <em style="font-size:13px;font-style:normal;color:#A09890;display:block;margin-top:6px;">(The pregnancy is always from someone close by.)</em></p>
+        <p class="q-src">Grace · <span style="color:var(--amber)">Community Champion</span></p>
+      </div>
+      <div class="q-card">
+        <p class="q-text">"Now he's sleeping with the boy, 16 years and 34 years. I think you can just try to imagine... this is affecting me, but it's affecting them sana sana sana."</p>
+        <p class="q-src">Grace · <span>Community Champion</span></p>
+      </div>
+      <div class="q-card q-card--sw">
+        <p class="q-text">"They got reported but hakukaa ndani sana. Nilidhani since victim alikuwa under 18, wangekuwa a bit more strict." <em style="font-size:13px;font-style:normal;color:#A09890;display:block;margin-top:6px;">(He didn't stay inside long. I thought since the victim was under 18 they would be stricter.)</em></p>
+        <p class="q-src">Grace · <span style="color:var(--amber)">Community Champion</span></p>
+      </div>
+    </div>
+
+    <hr class="rule">
+
+    <p class="slabel fade" style="margin-top:0">Phase 2: Current vs Future Storyboard</p>
+    <h3 class="sh2 fade" style="margin-top:8px">The Journey from Silence to Voice</h3>
+    <p class="fade" style="font-size:14.5px;color:var(--ink-mid);max-width:600px;margin-bottom:24px;line-height:1.7">The storyboard traced the shift from a victim trapped in silence, to one who discovers a discreet USSD reporting channel, to finally reporting anonymously and safely.</p>
+
+    <img class="img-shot fade" src="assets/images/storyboard_phase2.jpg" alt="Storyboard Phase 2: the victim saying &quot;let me tell XYZ about it&quot;, then &quot;He assaulted me&quot;, then using *xyz# to report, then &quot;Now I can report anonymously&quot;">
+    <p class="img-cap fade">↑ Phase 2 storyboard, sketched during fieldwork: from silence, to disclosure, to anonymous USSD reporting.</p>
+  </div>
+</section>
+
+<!-- ══════════════════════ 02 DEFINE ══════════════════════ -->
+<section class="section section--alt" id="define">
+  <div class="wm">Define</div>
+  <div class="c">
+    <p class="slabel fade">02 / Define · Activity 1, Phases 3–6</p>
+    <h2 class="sh fade">How Might We</h2>
+    <p class="si fade">Translating raw fieldwork testimonies into two sharp, actionable design challenges.</p>
+
+    <div class="hmw-grid fade">
+      <div class="hmw-card">
+        <p class="hmw-ey">HMW Statement 1</p>
+        <p class="hmw-text">How might we help GBV victims report incidences of assault anonymously and get them support and access to resources?</p>
+      </div>
+      <div class="hmw-card">
+        <p class="hmw-ey">HMW Statement 2</p>
+        <p class="hmw-text">How might we empower survivors to report incidents safely through discreet mobile technology, removing the fear of opposition?</p>
+      </div>
+    </div>
+
+    <hr class="rule">
+
+    <h3 class="sh2 fade" style="margin-top:0">Concept Note</h3>
+    <p class="fade" style="font-size:14.5px;color:var(--ink-mid);margin-bottom:22px;line-height:1.7">See how our concept evolved from draft to final after peer stress-testing.</p>
+
+    <div class="tabs fade">
+      <button class="tbtn on" onclick="switchTab('concept','draft',this)">Draft Concept</button>
+      <button class="tbtn" onclick="switchTab('concept','final',this)">Final Concept</button>
+    </div>
+
+    <div id="concept-draft" class="tpanel on fade">
+      <div class="cblock">
+        <div class="cblock-sec">
+          <p class="cblock-lbl">The Context</p>
+          <p class="cblock-title">A community in silent crisis</p>
+          <p>Kikuyu faces a silent but devastating crisis of Gender Based Violence and teenage pregnancy, often committed by "trusted" community members. While the area has high smartphone penetration, the social environment is overcome with silence, fear of retaliation, and severe lack of faith in the traditional justice system.</p>
+        </div>
+        <div class="cblock-sec">
+          <p class="cblock-lbl">The Friction</p>
+          <p class="cblock-title">Fear of retaliation, lack of privacy</p>
+          <p>Currently victims feel they have no safe way to report assault without being judged by the community. From an HCI perspective, relying on verbal communication or data-heavy apps that track users fails these users; it compromises their safety and ignores their financial constraints.</p>
+        </div>
+        <div class="cblock-sec">
+          <p class="cblock-lbl">The Intervention</p>
+          <p class="cblock-title">Discreet Reporting & Support Ecosystem</p>
+          <p>Anonymous reporting without account creation, using a simple interface and temporary PIN for case tracking. Accessible via web and USSD, ensuring inclusivity for users with or without internet. Session auto-deletion and a manual quick-exit feature ensure no traceable digital footprint.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="concept-final" class="tpanel fade">
+      <div class="cblock">
+        <div class="cblock-sec">
+          <p class="cblock-lbl">The Context (Strengthened)</p>
+          <p class="cblock-title">Extending to the most vulnerable</p>
+          <p>The final concept explicitly addresses the youngest victims, including 12-year-olds, who face abuse but lack personal devices or agency to seek help independently. The original overlooked this demographic entirely.</p>
+        </div>
+        <div class="cblock-sec">
+          <p class="cblock-lbl">The Friction (Deepened)</p>
+          <p class="cblock-title">Compounded barriers for child victims</p>
+          <p>For younger victims, the friction compounds: any digital reporting must be done via shared family devices or through secondary parties, risking exposure to the very abusers they live with. This required entirely new design responses.</p>
+        </div>
+        <div class="cblock-sec">
+          <p class="cblock-lbl">The Intervention (Three New Layers)</p>
+          <p class="cblock-title">Expanded ecosystem with child-access pathways</p>
+          <p>The final concept added three specific layers to close the child-access gap. See below.</p>
+        </div>
+        <div class="cblock-sec">
+          <p class="cblock-lbl">The Impact</p>
+          <p>GBV victims report anonymously and access real-time medical, legal, and counselling resources. For the youngest victims, the blend of physical safe nodes and proxy reporting ensures digital barriers do not prevent life-saving intervention.</p>
+        </div>
+      </div>
+    </div>
+
+    <hr class="rule">
+
+    <h3 class="sh2 fade" style="margin-top:0">Three Innovation Layers</h3>
+    <p class="fade" style="font-size:14.5px;color:var(--ink-mid);margin-bottom:24px;line-height:1.7">Developed in the final concept note to solve the access gap for children without personal phones.</p>
+
+    <div class="layers fade">
+      <div class="layer">
+        <p class="layer-n">Layer 01</p>
+        <p class="layer-t">Disguised USSD for Shared Phones</p>
+        <p class="layer-d">The USSD code mimics standard telecom codes (e.g., balance checks). Once a report is made, the system sends a dummy SMS that looks like a carrier notification, masking the true interaction on a borrowed family phone.</p>
+      </div>
+      <div class="layer">
+        <p class="layer-n">Layer 02</p>
+        <p class="layer-t">Proxy Reporting Mode</p>
+        <p class="layer-d">A dedicated pathway allowing trusted peers, older siblings, or teachers to act as secure conduits: reporting on behalf of the child without requiring the child's own digital footprint.</p>
+      </div>
+      <div class="layer">
+        <p class="layer-n">Layer 03</p>
+        <p class="layer-t">Trusted Community Nodes</p>
+        <p class="layer-d">Vetted physical safe spaces (like a specific pharmacy, or a champion like Grace) marked with a subtle, unbranded symbol. Children are taught to recognize these spaces, where agents log the case for the child.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ 03 IDEATE ══════════════════════ -->
+<section class="section" id="ideate">
+  <div class="wm">Ideate</div>
+  <div class="c">
+    <p class="slabel fade">03 / Ideate · Activity 2, Phases 1–3</p>
+    <h2 class="sh fade">Design Alternatives</h2>
+    <p class="si fade">Requirements audit first, then two competing design directions sketched, evaluated, and resolved.</p>
+
+    <h3 class="sh2 fade" style="margin-top:0">Requirements Audit</h3>
+    <div class="audit fade">
+      <p class="audit-lbl">Phase 1: Requirements Audit</p>
+      <div class="audit-row"><p class="audit-k">Primary user</p><p class="audit-v">Victims of GBV in Kibera / Kikuyu communities</p></div>
+      <div class="audit-row"><p class="audit-k">Access device</p><p class="audit-v">Shared family feature phone or borrowed peer phone, not a personal smartphone</p></div>
+      <div class="audit-row"><p class="audit-k">Physical context</p><p class="audit-v">Highly restrictive, high-anxiety environment, often inside the home, where physical privacy is near-zero</p></div>
+      <div class="audit-row"><p class="audit-k">Core task gap</p><p class="audit-v">Securely and discreetly reporting an active or past assault to get immediate help, e.g., a 16-year-old boy reporting GBV, where police may not take the case seriously</p></div>
+      <div class="audit-row"><p class="audit-k">Interaction type</p><p class="audit-v"><strong>Instructing</strong>: user issues commands via USSD numeric menus</p></div>
+    </div>
+
+    <div class="irq-box fade">
+      <strong>Why Instructing?</strong>
+      Navigating rapid, predictable menus allows a victim in a high-anxiety situation to act quickly and discreetly, avoiding conversational text inputs that take too much time and could leave a dangerous, easily discoverable digital trail on a shared device.
+    </div>
+
+    <h3 class="sh2 fade">Selected Sketches</h3>
+    <p class="fade" style="font-size:14.5px;color:var(--ink-mid);margin-bottom:24px;line-height:1.7">Two competing alternatives were sketched and stress-tested before selecting the USSD-first approach.</p>
+
+    <div class="alts fade">
+      <div class="alt">
+        <div class="alt-hdr">
+          <p class="alt-lbl">Alternative A: Selected</p>
+          <span class="alt-tag">USSD-first</span>
+        </div>
+        <img class="img-shot" src="assets/images/sketch_a.jpg" alt="Sketch A: USSD flow, dial the code, choose report or SOS or counselling, receive alert or PIN to nearby support">
+        <div class="alt-body">
+          <p class="alt-name">USSD Dial-Code Interface</p>
+          <p class="alt-desc">User dials *123# → navigates disguised carrier menu → selects "Community Support" (hidden) → reports incident type → receives dummy SMS confirmation. Zero data required, works on any feature phone.</p>
+        </div>
+      </div>
+      <div class="alt">
+        <div class="alt-hdr">
+          <p class="alt-lbl">Alternative B: Exploratory</p>
+          <span class="alt-tag" style="background:var(--cream-d);color:var(--ink-mid)">Web-based</span>
+        </div>
+        <img class="img-shot" src="assets/images/sketch_b.jpg" alt="Sketch B: web map, user opens website, sees nearby help centres, clicks a location for details, then selects Get Help or Report">
+        <div class="alt-body">
+          <p class="alt-name">Web-based Location Map</p>
+          <p class="alt-desc">User opens a website → sees a map of nearby help centres → views details, distance, contacts → selects "Get Help" or "Report" → system provides pin-connected directions and next steps.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ 04 PROTOTYPE ══════════════════════ -->
+<section class="section section--alt" id="prototype">
+  <div class="wm">Prototype</div>
+  <div class="c">
+    <p class="slabel fade">04 / Prototype · Activity 2, Phase 3</p>
+    <h2 class="sh fade">From Sketch to Screen</h2>
+    <p class="si fade">Three fidelity levels: lo-fi USSD flow sketch, mid-fidelity wireframes, and a full high-fidelity prototype.</p>
+
+    <div class="proto-tab-wrap fade">
+      <button class="proto-tab on" onclick="switchProto('lofi',this)">Lo-Fi Prototype</button>
+      <button class="proto-tab" onclick="switchProto('midfi',this)">Mid-Fi Wireframes</button>
+      <button class="proto-tab" onclick="switchProto('hifi',this)">Hi-Fi Prototype</button>
+    </div>
+
+    <!-- LO-FI -->
+    <div id="proto-lofi" class="proto-panel on fade">
+      <p style="font-size:14.5px;color:var(--ink-mid);margin-bottom:8px;line-height:1.7">The lo-fi prototype was a paper sketch of the full USSD flow, from dialling the code to receiving a disguised SMS confirmation. Below is the annotated flow:</p>
+
+      <div class="ussd-scroll">
+        <div class="ussd-flow">
+          <div class="ussd-scr">
+            <span class="ussd-step">Step 1: Dial</span>
+            <pre class="ussd-txt">* 1 2 3 #
+
+[ 1 ][ 2 ][ 3 ]
+[ 4 ][ 5 ][ 6 ]
+[ 7 ][ 8 ][ 9 ]
+[ * ][ 0 ][ # ]
+
+       CALL</pre>
+          </div>
+          <span class="ussd-arr">→</span>
+          <div class="ussd-scr">
+            <span class="ussd-step">Step 2: Disguised Menu</span>
+            <pre class="ussd-txt">Carrier Menu
+
+1. Check balance
+2. Buy bundles
+3. Community
+   support
+4. Urgent help
+
+0. Exit</pre>
+          </div>
+          <span class="ussd-arr">→</span>
+          <div class="ussd-scr">
+            <span class="ussd-step">Step 3: Hidden Menu</span>
+            <pre class="ussd-txt">Report an
+Incident
+
+1. Emergency SOS
+2. Report past
+   incident
+3. Seek
+   counselling
+
+0. Back</pre>
+          </div>
+          <span class="ussd-arr">→</span>
+          <div class="ussd-scr">
+            <span class="ussd-step">Step 4: Incident Type</span>
+            <pre class="ussd-txt">Type of Incident
+
+1. Physical
+   assault
+2. Sexual
+   violence
+3. Report
+   for peer
+
+0. Back</pre>
+          </div>
+          <span class="ussd-arr">→</span>
+          <div class="ussd-scr">
+            <span class="ussd-step">Step 5: Confirmation</span>
+            <pre class="ussd-txt">Request received
+
+REF #1992
+
+SMS sent:
+"Your balance
+is 450MB"
+
+[Data wiped]</pre>
+          </div>
+        </div>
+      </div>
+
+      <p style="font-size:12.5px;color:var(--ink-faint);margin-bottom:28px">↑ The final SMS deliberately mimics a balance notification, leaving no trace on a borrowed phone.</p>
+
+      <img class="img-shot fade" src="assets/images/lofi_sketch.png" alt="Hand-drawn lo-fi USSD prototype: dialling the code, the carrier menu disguise, the hidden report menu, incident type selection, and the wiped confirmation screen">
+      <p class="img-cap fade">↑ The original lo-fi sketch (Activity 2, Phase 3) that the annotated flow above was digitised from.</p>
+    </div>
+
+    <!-- MID-FI -->
+    <div id="proto-midfi" class="proto-panel fade">
+      <p style="font-size:14.5px;color:var(--ink-mid);margin-bottom:6px;line-height:1.7">Mid-fidelity wireframes showing the structured screen layout and user flow, before visual design was applied.</p>
+      <div class="figma-wrap">
+        <div class="figma-hdr">
+          <div class="figma-title">
+            <span class="figma-badge">Figma</span>
+            Mid-Fi Wireframes: Mũgambo USSD System
+          </div>
+          <a class="figma-link" href="https://www.figma.com/design/DSvtf8AwQv5IcnY91XwHY2/GBV-USSD-Mid-Fidelity-Wireframes?m=auto&t=J1yDcJaTOYBqoH8W-1" target="_blank">Open in Figma ↗</a>
+        </div>
+        <iframe src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/DSvtf8AwQv5IcnY91XwHY2/GBV-USSD-Mid-Fidelity-Wireframes?m=auto%26t=J1yDcJaTOYBqoH8W-1" allowfullscreen title="Mid-Fi Wireframes"></iframe>
+      </div>
+    </div>
+
+    <!-- HI-FI -->
+    <div id="proto-hifi" class="proto-panel fade">
+      <p style="font-size:14.5px;color:var(--ink-mid);margin-bottom:6px;line-height:1.7">Full high-fidelity prototype with final visual design, including the disguised USSD screens, reporting flow, and dummy SMS confirmation.</p>
+      <div class="figma-wrap">
+        <div class="figma-hdr">
+          <div class="figma-title">
+            <span class="figma-badge">Figma</span>
+            Hi-Fi: GBV USSD High Fidelity Wireframes
+          </div>
+          <a class="figma-link" href="https://www.figma.com/design/aTeFa5OvzGShe7PQyO1GNQ/GBV-USSD-High-Fidelity-Wireframes?node-id=0-1&t=plVh38lbFD42j8ZV-1" target="_blank">Open in Figma ↗</a>
+        </div>
+        <iframe src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/aTeFa5OvzGShe7PQyO1GNQ/GBV-USSD-High-Fidelity-Wireframes?node-id=0-1%26t=plVh38lbFD42j8ZV-1" allowfullscreen title="Hi-Fi Prototype"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ 05 TEST ══════════════════════ -->
+<section class="section" id="test">
+  <div class="wm">Test</div>
+  <div class="c">
+    <p class="slabel fade">05 / Test · Activity 2, Phases 4–5</p>
+    <h2 class="sh fade">Peer Evaluation & Iteration</h2>
+    <p class="si fade">The lo-fi prototype was stress-tested by peers against usability, UX, and contextual goals. Their feedback drove one key iteration.</p>
+
+    <div class="eval-wrap fade">
+      <table class="eval-tbl">
+        <thead>
+          <tr>
+            <th>Goal type</th>
+            <th>Goal</th>
+            <th>Reviewer question</th>
+            <th>Outcome / Remark</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="gbadge gb-u">Usability</span></td>
+            <td>Effective</td>
+            <td>Is it clear what the tool does and who it is for?</td>
+            <td>Clear overall, but how do users discover the code, and how do they follow up on a report?</td>
+          </tr>
+          <tr>
+            <td><span class="gbadge gb-u">Usability</span></td>
+            <td>Safe</td>
+            <td>Could the user make a costly mistake with this design?</td>
+            <td>Instructions are clear, but there is no "go back" option. A user who selects the wrong menu entry cannot correct it.</td>
+          </tr>
+          <tr>
+            <td><span class="gbadge gb-u">Usability</span></td>
+            <td>Learnable</td>
+            <td>Could someone with limited digital literacy use it for the first time?</td>
+            <td>Yes, the flow logic is easy and there are no complex instructions.</td>
+          </tr>
+          <tr>
+            <td><span class="gbadge gb-c">Context</span></td>
+            <td>Diversity</td>
+            <td>Does the design account for limited connectivity, low literacy, or shared devices?</td>
+            <td>Yes for connectivity and literacy. For shared devices, an assumption is made that the report is made on someone else's behalf.</td>
+          </tr>
+          <tr>
+            <td><span class="gbadge gb-x">UX</span></td>
+            <td>Motivating</td>
+            <td>Would the champion choose to use this again?</td>
+            <td>Yes for UX. But carrier charges may affect community champions reporting many cases; is bulk reporting possible?</td>
+          </tr>
+          <tr>
+            <td><span class="gbadge gb-x">UX</span></td>
+            <td>Helpful</td>
+            <td>Does the solution actually reduce the friction described?</td>
+            <td>Yes, anonymous reporting reduces perceived shame and removes the fear of community exposure.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sh2 fade">Peer Stress-Test Questions</h3>
+    <div class="acc fade">
+      <div class="acc-item">
+        <button class="acc-btn" onclick="toggleAcc(this)">What happens when they report? Do they get help? Are the police involved? <span class="acc-icon">+</span></button>
+        <div class="acc-body"><div class="acc-inner">The system connects users in real-time to nearby <em>medical, legal, and counselling services</em>. Given that the justice system is often cited as flawed and untrustworthy in this context, the platform prioritises direct service connections (NGOs, health centres, legal aid) over automatic police referral.</div></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn" onclick="toggleAcc(this)">Is there a way they can get help without going online? <span class="acc-icon">+</span></button>
+        <div class="acc-body"><div class="acc-inner">Yes this is exactly why <em>USSD</em> was chosen as the primary channel. USSD requires zero internet connectivity and works on any basic feature phone. Community Nodes (physical safe spaces) also provide a fully offline pathway for the youngest victims.</div></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn" onclick="toggleAcc(this)">When they report, can they be connected to counsellors? <span class="acc-icon">+</span></button>
+        <div class="acc-body"><div class="acc-inner">Yes. The system offers <em>"Seek counselling"</em> as one of three direct report pathways, and the support ecosystem connects users in real-time to nearby counselling services. The community of fellow GBV survivors adds a peer-support layer.</div></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn" onclick="toggleAcc(this)">What kind of help will they get on the application? <span class="acc-icon">+</span></button>
+        <div class="acc-body"><div class="acc-inner">Users receive: immediate SOS escalation; a case reference PIN for follow-up; real-time connection to nearby medical, legal, and counselling services; access to a survivor community; and psychosocial resource guides. The platform does not handle the cases directly; it connects people to the right support structures.</div></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn" onclick="toggleAcc(this)">How will children without phones be able to report incidents? <span class="acc-icon">+</span></button>
+        <div class="acc-body"><div class="acc-inner">The final concept note directly addresses this through three layers: <em>Disguised USSD</em> on borrowed phones (with dummy SMS masking); <em>Proxy Reporting</em> via trusted peers/teachers/siblings; and <em>Trusted Community Nodes</em>: physical safe spaces where a vetted agent logs the case on the child's behalf.</div></div>
+      </div>
+    </div>
+
+    <h3 class="sh2 fade">Iteration Note</h3>
+    <div class="iter fade">
+      <p class="iter-lbl">What changed after peer evaluation</p>
+      <p>Based on feedback regarding user safety, we added explicit <strong>"0 to go back"</strong> and <strong>"00 to instant-exit"</strong> commands to <em>every step</em> of the USSD interface. This belongs to the Prototyping activity, directly applying the <em>safety</em> and <em>user control</em> usability principles by modifying the interactive flow to prevent dangerous mistakes if a user needs to abort the session suddenly.</p>
+      <p style="margin-top:10px">Our next prototype cycle must answer: <em>Can users instinctively execute the emergency exit command ("00") quickly enough if their abuser unexpectedly walks into the room?</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ RESEARCH ══════════════════════ -->
+<section class="section section--alt" id="research">
+  <div class="wm">Research</div>
+  <div class="c">
+    <p class="slabel fade">Parallel Research Thread · Activity 3</p>
+    <h2 class="sh fade">Social Media & Mental Health Survey</h2>
+    <p class="si fade">A separate but parallel data-gathering thread explored how social media affects the mental health of Strathmore students, using a mixed-methods approach (questionnaire + semi-structured interview).</p>
+
+    <div class="consent-box fade">
+      <h3>Informed Consent: Data Gathering Activity (HCI 2026)</h3>
+      <p><strong>Study purpose:</strong> To explore how social media affects the mental health of students at Strathmore University.</p>
+      <p><strong>Participation:</strong> A short anonymous questionnaire (~8 minutes) or semi-structured interview (~10–15 minutes). No names, student IDs, or identifying information are collected.</p>
+      <p><strong>Sensitive topics:</strong> Questions focus on social media use, stress, sleep, and wellbeing only. No clinical questions. You may skip any question.</p>
+      <p><strong>Voluntary:</strong> Participation is completely voluntary and may be stopped at any time without penalty.</p>
+    </div>
+
+    <h3 class="sh2 fade" style="margin-top:0">Research Question</h3>
+    <p class="fade" style="font-size:16px;font-family:var(--fd);font-style:italic;color:var(--ink);margin-bottom:32px;line-height:1.5;padding-left:18px;border-left:3px solid var(--red)">"How does social media affect the mental health of students at Strathmore University?"</p>
+
+    <h3 class="sh2 fade" style="margin-top:0">Survey Instrument Overview</h3>
+    <div class="surv-grid fade">
+      <div class="surv-sec">
+        <p class="surv-sec-lbl">Section A</p>
+        <p class="surv-sec-t">Demographics</p>
+        <p class="surv-sec-d">Year of study, faculty, gender, residence type</p>
+      </div>
+      <div class="surv-sec">
+        <p class="surv-sec-lbl">Section B</p>
+        <p class="surv-sec-t">Usage Patterns</p>
+        <p class="surv-sec-d">Platforms, daily hours, timing, primary purpose</p>
+      </div>
+      <div class="surv-sec">
+        <p class="surv-sec-lbl">Section C</p>
+        <p class="surv-sec-t">Mental Health & Wellbeing</p>
+        <p class="surv-sec-d">Stress scale (1–10), anxiety frequency, sleep hours, mental exhaustion</p>
+      </div>
+      <div class="surv-sec">
+        <p class="surv-sec-lbl">Section D</p>
+        <p class="surv-sec-t">Impact of Social Media</p>
+        <p class="surv-sec-d">Likert-scale statements on stress, self-esteem, comparison, sleep, distraction</p>
+      </div>
+      <div class="surv-sec">
+        <p class="surv-sec-lbl">Section E</p>
+        <p class="surv-sec-t">Coping & Awareness</p>
+        <p class="surv-sec-d">Coping strategies, awareness of Strathmore mental health services, tool openness</p>
+      </div>
+      <div class="surv-sec">
+        <p class="surv-sec-lbl">Section F</p>
+        <p class="surv-sec-t">Open Reflection</p>
+        <p class="surv-sec-d">Free-text: personal experience, desired changes, additional thoughts</p>
+      </div>
+    </div>
+
+    <a class="surv-cta fade" href="https://ee.kobotoolbox.org/x/tfw3LuGd" target="_blank">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      View Live Questionnaire on KoboToolbox
+    </a>
+  </div>
+</section>
+
+<!-- ══════════════════════ PERSONA + JOURNEY ══════════════════════ -->
+<section class="section" id="persona">
+  <div class="wm">Persona</div>
+  <div class="c">
+    <p class="slabel fade">Activity 4 · User Persona & Journey Map</p>
+    <h2 class="sh fade">Meet Ethan Chengaways</h2>
+    <p class="si fade">A composite persona built from our survey and interview data, representing the Strathmore student caught in a social media doom-scroll cycle while managing academic pressure.</p>
+
+    <div class="persona fade">
+      <div class="p-avatar">
+        <div class="p-icon">EC</div>
+        <p class="p-name">Ethan Chengaways</p>
+        <p class="p-role">Age 20 · Full-time University Student · Nairobi, Kenya</p>
+      </div>
+      <div class="p-details">
+        <div>
+          <p class="p-blk-lbl">Goals</p>
+          <div class="p-blk-val">
+            <ul>
+              <li>Find a healthy way to cope when overwhelmed, lonely, or bored</li>
+              <li>Reduce daily social media use</li>
+              <li>Improve academic performance</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <p class="p-blk-lbl">Pain Points</p>
+          <div class="p-blk-val">
+            <ul>
+              <li>Heavy mental exhaustion and anxiety</li>
+              <li>Intense comparison to peers online</li>
+              <li>Complete lack of control over habits</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <p class="p-blk-lbl">Behaviours</p>
+          <div class="p-blk-val">Uses social media 5–10 hours/day as an escape mechanism. Primary driver is "survival," coping with stress, not entertainment.</div>
+        </div>
+        <div>
+          <p class="p-blk-lbl">Motivations</p>
+          <div class="p-blk-val">Peer pressure, looking for hope, escaping current academic reality. Not pleasure-seeking, coping.</div>
+        </div>
+        <div class="p-quote">
+          <p>"I just want to feel something, anything, other than what I'm feeling."</p>
+          <p>"I just can't stop."</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sh2 fade">User Journey Map: Breaking the Doom-Scroll Cycle</h3>
+    <p class="fade" style="font-size:14.5px;color:var(--ink-mid);margin-bottom:8px;line-height:1.7">Scenario: Ethan tries to complete a difficult assignment without using social media to escape feelings of stress and boredom.</p>
+
+    <div class="jm-wrap fade">
+      <table class="jm-tbl">
+        <thead>
+          <tr>
+            <th></th>
+            <th><div class="snum">1</div><br>Trigger</th>
+            <th><div class="snum">2</div><br>First Contact</th>
+            <th><div class="snum">3</div><br>Engagement</th>
+            <th><div class="snum snum--c">4</div><br>Crisis</th>
+            <th><div class="snum">5</div><br>Resolution</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><p class="row-lbl">Actions</p></td>
+            <td>Feels overwhelmed by assignment; scrolls for 2 hours; realises the time lost</td>
+            <td>Opens the digital wellness/focus app they installed to block social media</td>
+            <td>Initiates a "Focus Session" blocking all social apps for 2 hours</td>
+            <td>Hits a mental block; feels a strong urge to disable the app blocker</td>
+            <td>Uses an in-app coping tool instead of bypassing the block; finishes the task</td>
+          </tr>
+          <tr>
+            <td><p class="row-lbl">Thinking</p></td>
+            <td>"I just can't stop. I'm wasting so much time and falling behind."</td>
+            <td>"I hope this actually stops me and isn't too complicated."</td>
+            <td>"Okay, the apps are locked. I have to face this assignment now."</td>
+            <td>"Just 5 minutes of scrolling won't hurt. I'm too stressed for this."</td>
+            <td>"I actually survived without it. I feel a bit more in control."</td>
+          </tr>
+          <tr>
+            <td><p class="row-lbl">Feeling</p></td>
+            <td><span class="fbadge fb-low">Exhausted, Anxious</span></td>
+            <td><span class="fbadge fb-med">Cautious, Hopeful</span></td>
+            <td><span class="fbadge fb-mhi">Vulnerable, Determined</span></td>
+            <td><span class="fbadge fb-lo2">Agitated, Overwhelmed</span></td>
+            <td><span class="fbadge" style="background:var(--sage-pale);color:var(--sage)">Relieved, Proud</span></td>
+          </tr>
+          <tr>
+            <td><p class="row-lbl">Pain Points</p></td>
+            <td>Guilt cycle; comparison makes anxiety worse</td>
+            <td>App may require complex setup or too many permissions</td>
+            <td>The sudden silence feels lonely and uncomfortable</td>
+            <td>Too easy to bypass blockers; the urge to escape is overwhelming</td>
+            <td>Fear of relapsing tomorrow; unsustainable without reinforcement</td>
+          </tr>
+          <tr>
+            <td><p class="row-lbl">Opportunities</p></td>
+            <td><span class="opp-tag">Trigger alert when screen time exceeds limit in one sitting</span></td>
+            <td><span class="opp-tag">One-tap "emergency focus" mode</span></td>
+            <td><span class="opp-tag">Lo-fi ambient alternatives (lo-fi beats, breathing visualiser)</span></td>
+            <td><span class="opp-tag">1-min breathing friction gate before block can be lifted</span></td>
+            <td><span class="opp-tag">Positive reinforcement tracking + anonymous peer support</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="ec-wrap fade">
+      <p class="ec-lbl">Emotion Curve: Stage 4 (Crisis) is the #1 design intervention point</p>
+      <svg viewBox="0 0 620 180" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L6,3 L0,6 Z" fill="#A09890"/>
+          </marker>
+        </defs>
+        <!-- Grid lines -->
+        <line x1="50" y1="20" x2="50" y2="155" stroke="#DDD7CE" stroke-width="1"/>
+        <line x1="50" y1="155" x2="600" y2="155" stroke="#DDD7CE" stroke-width="1" marker-end="url(#arr)"/>
+        <line x1="50" y1="20" x2="50" y2="20" stroke="#DDD7CE" stroke-width="1"/>
+        <!-- Y axis label -->
+        <text x="14" y="90" font-size="9" fill="#A09890" transform="rotate(-90 14 90)" font-family="Inter, sans-serif" text-anchor="middle">Emotional State</text>
+        <text x="30" y="25" font-size="9" fill="#A09890" font-family="Inter, sans-serif">Good</text>
+        <text x="30" y="152" font-size="9" fill="#A09890" font-family="Inter, sans-serif">Low</text>
+        <!-- Stage x-positions: 100,195,290,385,480 -->
+        <!-- Y positions (from top, so lower=worse): Stage1=118,Stage2=88,Stage3=65,Stage4=145,Stage5=38 -->
+        <!-- Smooth path -->
+        <path d="M100,118 C130,118 165,88 195,88 C225,88 260,65 290,65 C320,65 350,145 385,145 C415,145 450,38 480,38" fill="none" stroke="#B92B2B" stroke-width="2.5" stroke-linecap="round"/>
+        <!-- Area fill -->
+        <path d="M100,118 C130,118 165,88 195,88 C225,88 260,65 290,65 C320,65 350,145 385,145 C415,145 450,38 480,38 L480,155 L100,155 Z" fill="rgba(185,43,43,0.06)"/>
+        <!-- Stage dots -->
+        <circle cx="100" cy="118" r="5" fill="white" stroke="#B92B2B" stroke-width="2"/>
+        <circle cx="195" cy="88" r="5" fill="white" stroke="#B92B2B" stroke-width="2"/>
+        <circle cx="290" cy="65" r="5" fill="white" stroke="#B92B2B" stroke-width="2"/>
+        <circle cx="385" cy="145" r="8" fill="#B92B2B"/>
+        <circle cx="480" cy="38" r="5" fill="white" stroke="#3B7A52" stroke-width="2"/>
+        <!-- Stage labels -->
+        <text x="100" y="172" font-size="9.5" fill="#A09890" font-family="Inter, sans-serif" text-anchor="middle">Trigger</text>
+        <text x="195" y="172" font-size="9.5" fill="#A09890" font-family="Inter, sans-serif" text-anchor="middle">First Contact</text>
+        <text x="290" y="172" font-size="9.5" fill="#A09890" font-family="Inter, sans-serif" text-anchor="middle">Engagement</text>
+        <text x="385" y="172" font-size="9.5" fill="#B92B2B" font-family="Inter, sans-serif" text-anchor="middle" font-weight="600">Crisis ← Design here</text>
+        <text x="480" y="172" font-size="9.5" fill="#3B7A52" font-family="Inter, sans-serif" text-anchor="middle">Resolution</text>
+        <!-- Crisis annotation -->
+        <line x1="385" y1="131" x2="385" y2="155" stroke="#B92B2B" stroke-width="1" stroke-dasharray="3,2"/>
+      </svg>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <p class="footer-brand">Mũgambo</p>
+      <p class="footer-tag">A Discreet GBV Reporting and Support Ecosystem, designed through community fieldwork in Kibera and Kikuyu, Kenya.</p>
+    </div>
+    <div>
+      <p class="footer-mlbl">Team</p>
+      <p class="footer-mval">
+        190004 · Chingwena Mukundi Witness<br>
+        189588 · Mutungi Travis Njenga<br>
+        183523 · Karanei Kimutai Michael<br>
+        189984 · Muriuki Alvin Murithi<br>
+        189595 · Natalie Chelagat<br><br>
+        Strathmore University SCES · HCI 2026
+      </p>
+    </div>
+  </div>
+  <div class="footer-bot">
+    <span>Group 5 · BICS Year III · Strathmore University School of Computing and Engineering Sciences</span>
+    <span>Human-Computer Interaction · 2025/2026</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
